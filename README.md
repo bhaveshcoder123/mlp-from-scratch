@@ -2,6 +2,17 @@
 
 A NumPy implementation of an arbitrary-depth, fully connected neural network for binary and multiclass classification. The core MLP extends the original XOR implementation and follows the backpropagation equations in IIT Madras CS7015, Lecture 4.
 
+## Google Colab — live demonstration
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhaveshcoder123/mlp-from-scratch/blob/main/MLP_Colab.ipynb)
+
+Open `MLP_Colab.ipynb` and select **Runtime → Run all**. Because this repository is private, authorize GitHub access in Colab if prompted, or download the notebook and upload it directly at https://colab.research.google.com/. Both official UCI data splits are embedded and verified in the setup cell; no separate data upload, GPU or Drive mount is needed.
+
+- `QUICK_DEMO` (default): all seven studies, 17 configurations, seed 42, 30 epochs; live demonstration only.
+- `FULL_REPORT`: all 51 training runs, 100 epochs, seeds 42–44; original report protocol.
+
+The notebook also supports a selectable test-digit prediction and saves all generated CSVs/figures in a mode-specific ZIP. The original executed notebook remains unchanged.
+
 ## Setup
 
 Python 3.11+ is recommended. From this repository's root:
