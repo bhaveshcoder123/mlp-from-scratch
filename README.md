@@ -22,7 +22,7 @@ The notebook attempts to download the original UCI Optical Recognition of Handwr
 - [optdigits.tra](https://archive.ics.uci.edu/ml/machine-learning-databases/optdigits/optdigits.tra) — 3,823 development observations.
 - [optdigits.tes](https://archive.ics.uci.edu/ml/machine-learning-databases/optdigits/optdigits.tes) — 1,797 observations from different writers.
 
-The development set is split into 3,058 training and 765 validation samples using proportionate stratified sampling. The official test set stays separate. No alternative dataset is automatically substituted. The completed local ZIP includes the two original files supplied by the group. They remain excluded from Git by default; a fresh clone can download them from UCI.
+The development set is split into 3,058 training and 765 validation samples using proportionate stratified sampling. The official test set stays separate. No alternative dataset is automatically substituted. The repository includes the two original files supplied by the group; no separate download is required.
 
 ## Notebook contents
 
